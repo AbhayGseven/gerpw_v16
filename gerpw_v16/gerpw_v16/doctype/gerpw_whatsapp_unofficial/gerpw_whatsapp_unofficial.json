@@ -1,0 +1,150 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-17 11:04:01.193778",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "data_section",
+  "sender",
+  "receiver",
+  "message",
+  "file_url",
+  "sent_from",
+  "sent_by",
+  "status",
+  "error_message",
+  "type",
+  "json",
+  "send_attachment",
+  "to_be_sent_on",
+  "channel_id",
+  "is_read"
+ ],
+ "fields": [
+  {
+   "fieldname": "data_section",
+   "fieldtype": "Section Break",
+   "label": "data"
+  },
+  {
+   "fieldname": "sender",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Sender"
+  },
+  {
+   "fieldname": "message",
+   "fieldtype": "Long Text",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Message"
+  },
+  {
+   "fieldname": "file_url",
+   "fieldtype": "Small Text",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "File Url"
+  },
+  {
+   "fieldname": "sent_from",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "label": "Sent From"
+  },
+  {
+   "fieldname": "sent_by",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Sent By"
+  },
+  {
+   "default": "pending",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "pending\ncompleted\nerror"
+  },
+  {
+   "fieldname": "error_message",
+   "fieldtype": "Long Text",
+   "in_filter": 1,
+   "label": "Error Message"
+  },
+  {
+   "default": "instant",
+   "fieldname": "type",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Type",
+   "options": "instant\nschedule"
+  },
+  {
+   "fieldname": "receiver",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Receiver"
+  },
+  {
+   "fieldname": "json",
+   "fieldtype": "JSON",
+   "label": "Json"
+  },
+  {
+   "default": "0",
+   "fieldname": "send_attachment",
+   "fieldtype": "Check",
+   "label": "Send Attachment"
+  },
+  {
+   "fieldname": "to_be_sent_on",
+   "fieldtype": "Datetime",
+   "label": "To Be Sent On"
+  },
+  {
+   "fieldname": "channel_id",
+   "fieldtype": "Int",
+   "label": "Channel Id"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_read",
+   "fieldtype": "Check",
+   "label": "Is Read"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-17 11:08:34.242632",
+ "modified_by": "Administrator",
+ "module": "Gerpw V16",
+ "name": "Gerpw Whatsapp Unofficial",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

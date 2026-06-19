@@ -149,6 +149,14 @@ app_license = "mit"
 # Scheduled Tasks
 # ---------------
 
+scheduler_events = {
+    "Cron": {
+        "* * * * *": [
+            "gerpw_v16.gerpw_v16.custom.utils.auto_whatsapp_sender"
+        ]
+    }
+    
+
 # scheduler_events = {
 # 	"all": [
 # 		"gerpw_v16.tasks.all"
@@ -165,7 +173,7 @@ app_license = "mit"
 # 	"monthly": [
 # 		"gerpw_v16.tasks.monthly"
 # 	],
-# }
+}
 
 # Testing
 # -------

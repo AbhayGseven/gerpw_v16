@@ -1,0 +1,93 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-17 11:16:35.720600",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "whatsapp_settings_section",
+  "whatsapp_message_auto_sender_api",
+  "enable_whatsapp_message_auto_sender",
+  "whatsapp_message_auto_sender_channel_id",
+  "whatsapp_message_auto_sender_webhook",
+  "whatsapp_message_auto_sender_number",
+  "general_section",
+  "decrypt_key",
+  "is_production"
+ ],
+ "fields": [
+  {
+   "fieldname": "whatsapp_settings_section",
+   "fieldtype": "Section Break",
+   "label": "Whatsapp Settings"
+  },
+  {
+   "fieldname": "whatsapp_message_auto_sender_api",
+   "fieldtype": "Data",
+   "label": "Whatsapp Message Auto Sender Api"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_whatsapp_message_auto_sender",
+   "fieldtype": "Check",
+   "label": "Enable Whatsapp Message Auto Sender"
+  },
+  {
+   "fieldname": "whatsapp_message_auto_sender_channel_id",
+   "fieldtype": "Data",
+   "label": "Whatsapp Message Auto Sender Channel Id"
+  },
+  {
+   "fieldname": "whatsapp_message_auto_sender_webhook",
+   "fieldtype": "Data",
+   "label": "Whatsapp Message Auto Sender Webhook"
+  },
+  {
+   "fieldname": "whatsapp_message_auto_sender_number",
+   "fieldtype": "Data",
+   "label": "Whatsapp Message Auto Sender Number"
+  },
+  {
+   "fieldname": "general_section",
+   "fieldtype": "Section Break",
+   "label": "General"
+  },
+  {
+   "fieldname": "decrypt_key",
+   "fieldtype": "Data",
+   "label": "Decrypt Key"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_production",
+   "fieldtype": "Check",
+   "label": "Is Production"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-11-17 14:35:08.169932",
+ "modified_by": "Administrator",
+ "module": "Gerpw V16",
+ "name": "Gerpw Setting",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
